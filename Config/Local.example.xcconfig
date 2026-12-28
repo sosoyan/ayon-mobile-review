@@ -1,0 +1,16 @@
+// Copy this file to Local.xcconfig in the same folder and fill in your values:
+//     cp Config/Local.example.xcconfig Config/Local.xcconfig
+// Git ignores the copy. Xcode reads it for signing, and server-addon/create_package.py for the notifications.
+
+// The team ID of your paid Apple Developer membership: developer.apple.com > Account > Membership details.
+DEVELOPMENT_TEAM = ABCDE12345
+
+// An ID for the app that nobody else uses. The notification extension adds ".notifications" to it.
+APP_BUNDLE_ID = com.example.ayonreview
+
+// With a free Apple Account, remove the slashes from the next line. The app then has no notifications.
+// APP_ENTITLEMENTS =
+
+// The ID of your Apple push key. It can also be entered in the addon's settings in AYON.
+// Never put the .p8 file itself here or anywhere else in this folder. It belongs in an AYON secret.
+PUSH_KEY_ID =

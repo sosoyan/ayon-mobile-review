@@ -1,0 +1,10 @@
+// The app's identity. Your own values belong in Local.xcconfig, which git ignores.
+// Without that file, the app still runs in the simulator.
+
+APP_BUNDLE_ID = com.example.ayonreview
+DEVELOPMENT_TEAM =
+
+// What the app needs for notifications. Empty for a free Apple Account, which cannot use them.
+APP_ENTITLEMENTS = Config/AyonMobileReview.entitlements
+
+#include? "Local.xcconfig"

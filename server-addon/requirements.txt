@@ -1,0 +1,4 @@
+# HTTP/2 for httpx, which AYON ships without. Apple accepts nothing older. Pure Python only.
+h2==4.3.0
+hpack==4.1.0
+hyperframe==6.1.0
